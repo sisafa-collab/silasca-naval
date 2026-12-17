@@ -51,8 +51,8 @@ st.markdown("""
 @st.cache_data
 def carregar_tabela_referencia():
     # Tenta carregar XLSX ou CSV de forma inteligente direto do GitHub
-    arquivo_xlsx = "CISSFA-2026.xlsx"
-    arquivo_csv = "CISSFA-2026.csv"
+    arquivo_xlsx = "CISSFA-2023.xlsx"
+    arquivo_csv = "CISSFA-2023.csv"
     
     df_ref = None
     
